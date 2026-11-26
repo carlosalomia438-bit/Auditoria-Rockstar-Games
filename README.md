@@ -79,3 +79,14 @@ Considero que este orden tiene sentido porque primero se revisa **cómo se prote
 Para Rockstar Games utilizaría los tres marcos porque cada uno aporta algo diferente. **ISO/IEC 27001** ayudaría a revisar la seguridad de la información, **ITIL** permitiría revisar la gestión de los servicios y **COBIT** ayudaría a revisar el control y manejo general de TI.
 
 En mi opinión, utilizar los tres sería mejor que utilizar solamente uno, ya que permitiría tener una idea más completa de los posibles problemas tecnológicos de la empresa y de cómo podrían controlarse.
+
+
+## 5. Taller final: prueba, informe y plan de acción
+
+Se agregó el informe final para dar continuidad a la matriz de riesgos y al plan de auditoría. Incluye la documentación de una prueba de permisos, un hallazgo ilustrativo y un plan de acción con responsables propuestos, prioridades, plazos y evidencia de cierre.
+
+**Importante:** la prueba y el hallazgo están identificados como simulados, ya que no se tuvo acceso a los sistemas ni a la evidencia interna de Rockstar Games.
+
+- [Informe final de auditoría y plan de acción](Informe-Final-y-Plan-de-Accion.md)
+- [Matriz de riesgos](Taller-2-Matriz-de-Riesgos.md)
+- [Plan de auditoría del riesgo 2](Plan-de-Auditoria-Riesgo-2.md)
